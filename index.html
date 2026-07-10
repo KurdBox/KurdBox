@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KurdBox- دەسپێک</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+     <div class="menu-icon" onclick="toggleMenu()">☰</div>
+    <div class="logo">🍿 KurdBox</div>
+    <div class="search-container">
+        <input type="text" id="searchBox" placeholder="گەڕیان بو فلمی...">
+    </div>
+    </nav>
+	<!-- The Side Navigation Menu -->
+<div id="sideMenu" class="sidebar">
+    <a href="#" class="close-btn" onclick="toggleMenu()">×</a>
+    <a href="index.html">سەرەکی</a>
+    <a href="movies.html">فلم</a>
+    <a href="series.html">زنجیرە</a>
+    <a href="trending.html">بەرنیاسترین</a>
+    <a href="admin.html">کۆنترۆڵ</a>
+</div>
+    <header class="hero">
+        <h1>بخێرهاتی</h1>
+        <p>تەماشەی خوشترین زنجیر و فلمێ خو بکە</p>
+        <button id="watchBtn">دەسپێکرنا تەماشەکرنێ</button>
+    </header>
+    <section class="movies">
+        <h2>فلمێن ئەکشن</h2>
+        <div class="movie-row Trending-row">
+            <div class="movie-card" data-title="the last kingdom">
+                <a href="lastkingdom.html">
+                    <img src="images/movie1.jpg" alt="The Last Kingdom">
+                    <h3>The Last Kingdom</h3>
+                    <p>8.5/10</p>
+                    <span>Action • Drama</span>
+                </a>
+            </div>
+            <div class="movie-card" data-title="movie 2">
+                <a href="#">
+                    <img src="images/movie2.jpg" alt="Movie 2">
+                    <h3>Movie 2</h3>
+                    <p>7.8/10</p>
+                    <span>Action • Sci-Fi</span>
+                </a>
+            </div>
+            <div class="movie-card" data-title="movie 3">
+                <a href="#">
+                    <img src="images/movie3.jpg" alt="Movie 3">
+                    <h3>Movie 3</h3>
+                    <p>8.0/10</p>
+                    <span>Adventure</span>
+                </a>
+            </div>
+            <div class="movie-card" data-title="movie 4">
+                <a href="#">
+                    <img src="images/movie4.jpg" alt="Movie 4">
+                    <h3>Movie 4</h3>
+                    <p>9.0/10</p>
+                    <span>Drama • History</span>
+                </a>
+            </div>
+            <div class="movie-card" data-title="movie 5">
+                <a href="#">
+                    <img src="images/movie5.jpg" alt="Movie 5">
+                    <h3>Movie 5</h3>
+                    <p>8.2/10</p>
+                    <span>Fantasy</span>
+                </a>
+            </div>
+        </div>
+        <h2>زنجیرە یێن ئەنیمی</h2>
+        <div class="movie-row anime-row"></div>
+    </section>
+    <section class="categories">
+        <h2>بەشێن وا</h2>
+        <div class="category-boxes">
+            <div class="category" data-category="movies">فلم</div>
+            <div class="category" data-category="series">زنجیرە</div>
+            <div class="category" data-category="trending">بەرنیاسترین</div>
+            <div class="category" data-category="top-rated">Top Rated</div>
+            <div class="category" data-category="anime">ئەنیمێ</div>
+        </div>
+    </section>
+    <!-- Sliding Sidebar Drawer -->
+    <div id="sidebarDrawer" class="sidebar-drawer">
+        <div class="sidebar-header">
+            <button id="closeDrawerBtn">&times;</button>
+        </div>
+        <div class="sidebar-links">
+            <a href="index.html" class="drawer-item active">دەسپێک</a>
+            <a href="movies.html" class="drawer-item">فلم</a>
+            <a href="series.html" class="drawer-item">زنجیرە</a>
+            <a href="trending.html" class="drawer-item">بەرنیاسترین</a>
+            <a href="#" class="drawer-item">ئەنیمێ</a>
+        </div>
+    </div>
+    <!-- Dark Backdrop Overlay -->
+    <div id="drawerOverlay" class="drawer-overlay"></div>
+    <script src="script.js"></script>
+</body>
+</html>

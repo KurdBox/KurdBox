@@ -1,0 +1,373 @@
+*{
+	margin:0;
+	padding:0;
+	box-sizing:border-box;
+	}
+	body{
+		background:#111;
+		color:white;
+		font-family:Arial, sans-serif;
+		}
+		nav {
+    display: flex;
+    justify-content: flex-start; /* Aligns items from right to left */
+    align-items: center;
+    gap: 20px; /* Space between the menu icon and the logo */
+    background: #111;
+    padding: 15px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    direction: rtl; /* Makes everything go right-to-left */
+}
+.logo {
+    color: #e50914;
+    font-size: 32px;
+    font-weight: bold;
+}
+.menu-icon {
+    font-size: 28px;
+    color: white;
+    cursor: pointer;
+    user-select: none;
+}
+.search-container {
+    margin-right: auto; /* Pushes the search box all the way to the left side */
+}
+#searchBox {
+    padding: 8px 15px;
+    border-radius: 4px;
+    border: 1px solid #333;
+    background-color: #222;
+    color: white;
+    text-align: right;
+}
+							.hero{
+								background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+								url("images/movie1.jpg");
+								background-size: cover;
+								background-position: center;
+								height: 70vh;
+								display: flex;
+								flex-direction: column;
+								justify-content: center;
+								align-items: center;
+								text-align: center;
+								color: white;
+								}
+								.hero h1{
+									font-size:60px;
+									margin-bottom:15px;
+									text-shadow:2px 2px 10px black;
+									}
+									.hero p{
+										font-size:22px;
+										margin-bottom:25px;
+										}
+										.hero button{
+											padding:15px 35px;
+											border:none;
+											border-radius:8px;
+											background:#ff4500;
+											color:white;
+											font-size:18px;
+											cursor:pointer;
+											transition:.3s;
+											}
+											.hero button:hover{
+												background:#ff6a33;
+												transform:scale(1.05);
+												}
+												.movies{
+													padding:50px;
+													}
+													.movies h2{
+														margin-bottom:20px;
+														}
+														.movie-row{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+Highlight that block and replace it entirely with this Netflix-style scrolling code:
+.movie-row {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 10px 0;
+    scroll-behavior: smooth;
+}
+
+/* This hides the ugly default browser scrollbar to keep it looking clean */
+.movie-row::-webkit-scrollbar {
+    display: none;
+}
+															.movie-card img{
+																width:180px;
+																border-radius:10px;
+																transition:0.3s;
+																}
+																.movie-card img:hover{
+																	transform:scale(1.08);
+																	box-shadow:0 0 25px rgba(255,70,0,0.8);
+																	}
+																	.movie-card{
+																		width:180px;
+																		text-align:center;
+																		color:white;
+																		transition:0.3s;
+																		cursor:pointer;
+																		}
+																		.movie-card h3{
+																			margin-top:10px;
+																			font-size:18px;
+																			}
+																			.movie-card p{
+																				color:gold;
+																				margin:5px 0;
+																				}
+																				.movie-card span{
+																					color:#bbb;
+																					font-size:14px;
+																					}
+																					.movie-page{
+																						display:flex;
+																						justify-content:center;
+																						align-items:center;
+																						gap:40px;
+																						padding:60px;
+																						color:white;
+																						}
+																						.movie-page img{
+																							width:300px;
+																							border-radius:15px;
+																							box-shadow:0 0 30px rgba(255,70,0,.7);
+																							}
+																							.movie-info{
+																								max-width:500px;
+																								}
+																								.movie-info h1{
+																									font-size:42px;
+																									color:#ff4500;
+																									margin-bottom:20px;
+																									}
+																									.watch-btn{
+																										padding:15px 35px;
+																										background:#ff4500;
+																										color:white;
+																										border:none;
+																										border-radius:8px;
+																										cursor:pointer;
+																										font-size:18px;
+																										}
+																										.watch-btn:hover{
+																											background:#ff6633;
+																											}
+																											#searchBox, #movieSearch {
+                                                                                                               padding: 10px 15px;
+                                                                                                                border: none;
+                                                                                                                border-radius: 20px;
+                                                                                                               outline: none;
+                                                                                                               width: 220px;
+                                                                                                               font-size: 16px;
+                                                                                                                 }
+                                                                                                                 #searchBox:focus, #movieSearch:focus {
+                                                                                                                 box-shadow: 0 0 15px rgba(255, 70, 0, 0.7);
+                                                                                                                    }
+
+																													.categories{
+																														padding:80px 50px;
+																														}
+																														.categories h2{
+																															color:white;
+																															margin-bottom:20px;
+																															}
+																															.category-boxes{
+																																display:flex;
+																																gap:20px;
+																																flex-wrap:wrap;
+																																}
+																																.category{
+																																	background:#1f1f1f;
+																																	color:white;
+																																	padding:20px 35px;
+																																	border-radius:10px;
+																																	cursor:pointer;
+																																	transition:0.3s;
+																																	}
+																																	.category:hover{
+																																		background:#ff4500;
+																																		transform:scale(1.05);
+																																		}
+																																		#movieSearch{
+																																			display:block;
+																																			width:60%;
+																																			margin:20px auto;
+																																			padding:12px;
+																																			font-size:18px;
+																																			border-radius:8px;
+																																			border:1px solid #ccc;
+																																			}
+																																			.movie-card:hover{
+																																				transform:scale(1.05);
+																																				}
+																																				/* --- Admin Panel Styles --- */
+.admin-container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #181818; /* Dark card background */
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+.admin-container h2 {
+    color: #fff;
+    margin-bottom: 10px;
+}
+.admin-container p {
+    color: #aaa;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+.form-group {
+    margin-bottom: 20px;
+}
+.form-group label {
+    display: block;
+    color: #fff;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+.form-group input, 
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    background-color: #333;
+    border: 1px solid #444;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+.form-group input:focus, 
+.form-group select:focus {
+    outline: none;
+    border-color: #e50914; /* Netflix Red focus border */
+}
+.admin-btn {
+    width: 100%;
+    padding: 14px;
+    background-color: #e50914; /* Netflix Red */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+.admin-btn:hover {
+    background-color: #b81d24; /* Darker red on hover */
+}
+/* --- SIDEBAR DRAWER STYLES --- */
+.sidebar-drawer {
+    position: fixed;
+    top: 0;
+    right: -300px; /* Hidden off-screen right */
+    width: 280px;
+    height: 100%;
+    background-color: #141414;
+    box-shadow: -5px 0 15px rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    transition: right 0.3s ease-in-out;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: right; /* Aligns Kurdish text right inside menu */
+}
+.sidebar-drawer.open {
+    right: 0; /* Slides into view */
+}
+.sidebar-header {
+    display: flex;
+    justify-content: flex-start; /* Pushes the close button to the left side */
+    margin-bottom: 30px;
+}
+#closeDrawerBtn {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 30px;
+    cursor: pointer;
+}
+.sidebar-links {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.drawer-item {
+    color: #bbb;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 12px 15px;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+    display: block;
+}
+.drawer-item:hover {
+    color: #fff;
+    background-color: #222;
+}
+.drawer-item.active {
+    background-color: #e50914; /* Accent Red color */
+    color: white;
+}
+.drawer-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 999;
+    display: none;
+}
+.drawer-overlay.open {
+    display: block;
+}
+/* Sidebar panel styling */
+.sidebar {
+    height: 100%;
+    width: 0; /* Hidden by default */
+    position: fixed;
+    z-index: 2000; /* Stays on top of everything */
+    top: 0;
+    right: 0; /* Opens from the right side */
+    background-color: #111;
+    overflow-x: hidden;
+    transition: 0.3s; /* Smooth slide effect */
+    padding-top: 60px;
+    direction: rtl;
+    box-shadow: -5px 0 15px rgba(0, 0, 0, 0.5);
+}
+/* Sidebar links */
+.sidebar a {
+    padding: 10px 25px;
+    text-decoration: none;
+    font-size: 22px;
+    color: white;
+    display: block;
+    transition: 0.3s;
+}
+/* Link hover effect */
+.sidebar a:hover {
+    color: #e50914;
+    background-color: #222;
+}
+/* The X close button */
+.sidebar .close-btn {
+    position: absolute;
+    top: 15px;
+    left: 25px; /* Places X on top-left of sidebar */
+    font-size: 36px;
+}
